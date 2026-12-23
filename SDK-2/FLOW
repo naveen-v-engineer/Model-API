@@ -1,0 +1,9 @@
+Install the Google GenAI SDK
+python -m pip install google-genai
+VERIFY
+python -m pip show google-genai
+
+Step 2: Import the SDK
+from google import genai
+- google — Package namespace.
+- genai — Module containing the functionality for interacting with Google's generative AI services.

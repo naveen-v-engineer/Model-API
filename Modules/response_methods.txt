@@ -1,0 +1,7 @@
+Attribute / Method	Purpose
+response.status_code	          Check HTTP status code
+response.text	                  Read the complete response as a string
+response.json()    	              Convert JSON response into a Python object
+response.headers	              Read HTTP response headers
+response.raise_for_status()	      Raise an exception for HTTP errors
+response.elapsed.total_seconds()  Measure time until response headers arrive

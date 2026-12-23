@@ -1,0 +1,16 @@
+2. Creating a chat session
+
+chat = client.chats.create(
+    model="gemini-3.5-flash-lite"
+)
+
+Here, chat is a Python object that manages conversation history.
+
+Sending messages
+response1 = chat.send_message("My name is Naveen.")
+
+print(response1.text)
+
+response2 = chat.send_message("What is my name?")
+
+print(response2.text)

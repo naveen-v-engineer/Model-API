@@ -1,0 +1,16 @@
+What is an SDK?
+SDK stands for Software Development Kit.
+
+An SDK is a collection of libraries, tools and supporting resources that helps developers build applications or interact with a particular platform or service.
+
+In our case, Google provides a Python SDK to interact with Gemini models without manually constructing HTTP requests.
+
+1. Why do we need an SDK?
+In our previous REST API practical, we manually configured the following:
+- API endpoint
+- Authentication headers
+- Request body structure
+- HTTP POST method
+- JSON serialization
+- Response extraction
+

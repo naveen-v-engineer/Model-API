@@ -1,0 +1,8 @@
+#Rest Api Fundamentals
+- API key and authentication
+- Endpoint configuration
+- HTTP headers and request body
+- JSON serialization and deserialization
+- HTTP status codes
+- Response extraction
+- Token usage information

@@ -1,0 +1,28 @@
+Topic 4 — System Instructions and Generation Configuration
+
+1. System instruction
+response = client.models.generate_content(
+    model="gemini-3.5-flash-lite",
+    contents="Explain Generative AI"
+)
+
+2. Import the configuration module
+from google.genai import types
+response = client.models.generate_content(
+    model="gemini-3.5-flash-lite",
+    contents="Explain Generative AI",
+    config=types.GenerateContentConfig(
+        system_instruction="You are a professional AI trainer. Explain concepts with technical examples."
+    )
+)
+
+print(response.text)
+
+
+Configurations:
+system_instruction	     Guides model behaviour
+max_output_tokens	     Limits output token generation
+temperature	             Controls sampling randomness on supported models
+top_k	                 Restricts token selection on supported models
+top_p	                 Controls probability-based token selection on supported models
+stop_sequences	         Specifies stopping sequences on supported models
