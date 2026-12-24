@@ -1,2 +1,20 @@
-requests
-python-dotenv
+# requests
+# python-dotenv
+
+# pip install "google-genai[local-tokenizer-transformers]"
+
+#local tokenizer syntax
+
+# from google.genai.local_tokenizer import LocalTokenizer
+
+# tokenizer = LocalTokenizer(
+#     model_name="gemini-3.5-flash"
+# )
+
+# result = tokenizer.compute_tokens("Explain Python")
+
+# print(result.tokens_info[0].tokens)
+# print(result.tokens_info[0].token_ids)
+
+
+# print(dictchange["candidates"][0]["content"]["parts"][0]["text"])

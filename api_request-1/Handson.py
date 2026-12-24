@@ -22,10 +22,7 @@ data={
 
 response=requests.post(url,json=data,headers=header)
 
-
-result=response.json()
-
-print(result["candidates"][0]["content"]["parts"][0]["text"])
+print(response.text)
 
 
 

@@ -14,3 +14,6 @@ print(response1.text)
 response2 = chat.send_message("What is my name?")
 
 print(response2.text)
+
+
+r"E:\Model-API-Repo\Model-API\.env"
